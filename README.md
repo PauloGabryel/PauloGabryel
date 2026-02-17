@@ -1,9 +1,3 @@
-<h1 align="center">🖥️ Olá! Sou Paulo Gabryel</h1>
-
-<p align="center">
-  Estudante de Desenvolvimento de Sistemas <br>
-  Em formação na área de tecnologia
-</p>
 
 ## Sobre mim
 
