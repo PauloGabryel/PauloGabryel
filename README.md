@@ -13,11 +13,6 @@ Atualmente estou focado em evoluir minhas habilidades e construir uma base sóli
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
-## GitHub Stats
-<p align="center">
-  <img height="220em" src="https://github-readme-stats.vercel.app/api?username=PauloGabryel&show_icons=true&theme=dark&hide_border=true"/>
-</p>
-
 ## Objetivos
 - Evoluir minha lógica de programação  
 - Desenvolver projetos próprios  
